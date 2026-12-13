@@ -1,4 +1,3 @@
-
 # 🚨 SENTINEL
 ### Intelligent Disaster Detection & Emergency Response System
 
